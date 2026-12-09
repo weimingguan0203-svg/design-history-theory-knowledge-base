@@ -1,5 +1,7 @@
 # 设计史论知识库 / Design History Theory Knowledge Base
 
+仓库地址：https://github.com/weimingguan0203-svg/design-history-theory-knowledge-base
+
 以马格林（Victor Margolin）《世界设计史》第1—19章为语料的设计史论知识库，包含 2,747 条知识元、6,268 条关系，以及一个以“英国工艺美术运动中的手工艺理想与设计实践”为主题的专题子库。
 
 ## 规模

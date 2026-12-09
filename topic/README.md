@@ -4,6 +4,8 @@
 
 本专题从属于仓库全库，从 2,747 张世界设计史知识元卡中筛出 105 张专题核心卡，并补入 36 条经人工证据标注的专题关系。
 
+仓库：https://github.com/weimingguan0203-svg/design-history-theory-knowledge-base
+
 ## 统计
 
 - 知识元卡：105 张
