@@ -1,0 +1,109 @@
+{
+  "topic": "英国工艺美术运动中的手工艺理想与设计实践",
+  "cards": 105,
+  "system_relations": 168,
+  "editorial_relations": 36,
+  "relation_records": 204,
+  "unique_edges": 146,
+  "by_type": {
+    "person": 20,
+    "institution": 17,
+    "concept": 15,
+    "building": 5,
+    "work": 6,
+    "term": 13,
+    "publication": 11,
+    "event": 4,
+    "procedure": 6,
+    "place": 5,
+    "culture": 2,
+    "political-entity": 1
+  },
+  "by_primary_doc": {
+    "margolin-world-design-history-ch04": 2,
+    "margolin-world-design-history-ch05": 1,
+    "margolin-world-design-history-ch08": 2,
+    "margolin-world-design-history-ch09": 13,
+    "margolin-world-design-history-ch10": 75,
+    "margolin-world-design-history-ch12": 4,
+    "margolin-world-design-history-ch13": 3,
+    "margolin-world-design-history-ch14": 1,
+    "margolin-world-design-history-ch16": 1,
+    "margolin-world-design-history-ch17": 3
+  },
+  "by_relation_type": {
+    "involves_person": 62,
+    "associated_institution": 47,
+    "related_to": 41,
+    "uses_procedure": 13,
+    "relates_to_term": 10,
+    "authored_by": 7,
+    "located_at": 6,
+    "cited_by": 5,
+    "influenced": 4,
+    "relates_to_work": 3,
+    "published_by": 3,
+    "part_of": 2,
+    "successor_of": 1
+  },
+  "components": 6,
+  "main_component": 99,
+  "isolated": [
+    "buildings/white-house.md",
+    "buildings/hull-house-building.md",
+    "works/greenaway-birthday-book.md",
+    "cultures/british-middle-class.md"
+  ],
+  "average_degree": 2.78,
+  "density": 0.0267,
+  "top_degree": [
+    [
+      "persons/william-morris.md",
+      23
+    ],
+    [
+      "concepts/arts-and-crafts-movement.md",
+      20
+    ],
+    [
+      "institutions/morris-and-co.md",
+      11
+    ],
+    [
+      "institutions/kelmscott-press.md",
+      11
+    ],
+    [
+      "persons/john-ruskin.md",
+      8
+    ],
+    [
+      "institutions/morris-marshall-faulkner.md",
+      8
+    ],
+    [
+      "persons/charles-robert-ashbee.md",
+      6
+    ],
+    [
+      "persons/augustus-pugin.md",
+      6
+    ],
+    [
+      "institutions/guild-and-school-of-handicraft.md",
+      6
+    ],
+    [
+      "institutions/arts-and-crafts-exhibition-society.md",
+      5
+    ],
+    [
+      "persons/william-lethaby.md",
+      4
+    ],
+    [
+      "persons/philip-webb.md",
+      4
+    ]
+  ]
+}

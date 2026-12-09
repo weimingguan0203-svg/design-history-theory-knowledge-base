@@ -1,0 +1,15 @@
+{
+  "doc_id": "margolin-world-design-history-ch10",
+  "kind": "text",
+  "language": "zh",
+  "profile": "registered-only",
+  "source_assets": [
+    {
+      "path": "full.md",
+      "sha256": "569f0bb2bc4625932c4e1076f075d23c3ae236a17b4ad174b541a12050fbdc61",
+      "bytes": 98424
+    }
+  ],
+  "status": "registered_not_ingested",
+  "note": "本目录只登记第10章文本用于蒸馏准备；原文引用的 images/*.jpg 未随工作文件提供，未作图片视觉核验，也未完成 compact-v4 覆盖证明与语义验收。"
+}

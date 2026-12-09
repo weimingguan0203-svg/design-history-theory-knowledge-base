@@ -1,0 +1,61 @@
+---
+title: "伯里克利（Pericles）"
+name_en: "Pericles"
+type: person
+sub_type: other
+tags: ["人物", "政治家", "希腊"]
+sources:
+  - citation: "马格林《世界设计史》第3章「古典时期和早期拜占庭」，L14"
+    location: "第3章 古典时期和早期拜占庭，L14"
+    doc_id: margolin-world-design-history-ch03
+    evidence_ref:
+      doc_id: margolin-world-design-history-ch03
+      source_file: 02-sources/margolin-world-design-history-ch03/full.md
+      chapter_id: ch03-classical-byzantine
+      chunk_id: null
+created: 2026-12-09
+updated: 2026-12-09
+confidence: medium
+consensus: tentative
+source_count: 1
+last_verified: 2026-12-09
+review_due: 2027-12-09
+version: 1
+evidence_status: source_backed
+verification_level: L1
+verification_methods: [source_reading]
+relations: []
+---
+
+## 描述
+
+**中文：** 伯里克利是雅典的统治者，其统治时期希腊文化繁荣发展。
+
+**English:** Pericles was the ruler of Athens under whom Greek culture flourished.
+
+## 核心内容
+
+- **统治**：伯里克利统治雅典，希腊文化繁荣发展。[S1，L14]
+- **历史对照**：雅典文化繁荣之时，罗马正向包括希腊在内的周边地区发动进攻。[S1，L14]
+
+## 在层级体系中的位置
+
+本卡尚未挂接 domain / dimension / theme / topic。当前项目领域配置仍为源项目（信息可视化史），需先完成《世界设计史》领域适配，再按主题发现流程回填；这是研究债务，不用占位值伪装完成。
+
+## 相关知识元
+
+- [雅典（城邦）](../political-entities/athens-city-state.md)
+- [雅典](../places/athens.md)
+
+## 验证状态
+
+- **证据状态**: source_backed
+- **验证层级**: L1
+- **验证平台**: 原书文本
+- **匹配质量**: 直接陈述
+- **验证日期**: 2026-12-09
+- **证据范围**: source_claim
+
+## 参考文献
+
+1. 马格林《世界设计史》第3章「古典时期和早期拜占庭」，L14。

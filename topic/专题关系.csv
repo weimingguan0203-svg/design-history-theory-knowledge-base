@@ -1,0 +1,205 @@
+﻿来源,关系,目标,来源标题,目标标题,关系层,证据注记
+persons/arthur-mackmurdo.md,associated_institution,institutions/century-guild.md,阿瑟·赫吉特·马克穆多（Arthur Heygate Mackmurdo）,世纪行会（Century Guild）,系统推断,body link: 世纪行会
+persons/augustus-pugin.md,cited_by,publications/contrasts.md,A. W. N. 普金（A. W. N. Pugin）,"《对照》（Contrasts, 1836）",系统推断,body link: 《对照》
+persons/baillie-scott.md,associated_institution,institutions/guild-and-school-of-handicraft.md,巴里·司各特（M. H. Baillie Scott）,手工艺行会与学校（Guild and School of Handicraft）,系统推断,body link: 手工艺行会与学校
+persons/cfa-voysey.md,related_to,buildings/perrycroft-house.md,查尔斯·安尼斯雷·沃塞（C. F. A. Voysey）,佩里克罗夫特屋（Perrycroft House）,系统推断,body link: 佩里克罗夫特屋
+persons/charles-rennie-mackintosh.md,related_to,buildings/hill-house.md,查尔斯·雷尼·麦金托什（Charles Rennie Mackintosh）,"希尔住宅（Hill House, 1904）",系统推断,body link: 希尔住宅
+persons/charles-robert-ashbee.md,associated_institution,institutions/guild-and-school-of-handicraft.md,查尔斯·罗伯特·阿什比（Charles Robert Ashbee）,手工艺行会与学校（Guild and School of Handicraft）,系统推断,body link: 手工艺行会与学校
+persons/charles-robert-ashbee.md,associated_institution,institutions/essex-house-press.md,查尔斯·罗伯特·阿什比（Charles Robert Ashbee）,艾塞克斯府印刷厂（Essex House Press）,系统推断,body link: 艾塞克斯府印刷厂
+persons/charles-robert-ashbee.md,related_to,concepts/art-and-life-integration.md,查尔斯·罗伯特·阿什比（Charles Robert Ashbee）,艺术与生活融合（Art and Life Integration）,系统推断,body link: 艺术与生活融合
+persons/cobden-sanderson.md,associated_institution,institutions/doves-press.md,科布登-桑德森（T. J. Cobden-Sanderson）,丹弗印刷厂（Doves Press）,系统推断,body link: 丹弗印刷厂
+persons/cobden-sanderson.md,associated_institution,institutions/arts-and-crafts-exhibition-society.md,科布登-桑德森（T. J. Cobden-Sanderson）,艺术与手工艺展览协会（Arts and Crafts Exhibition Society）,系统推断,body link: 艺术与手工艺展览协会
+persons/dante-gabriel-rossetti.md,related_to,cultures/pre-raphaelite-brotherhood.md,但丁·迦百利·罗塞蒂（Dante Gabriel Rossetti）,拉斐尔前派兄弟会（Pre-Raphaelite Brotherhood）,系统推断,body link: 拉斐尔前派兄弟会
+persons/dante-gabriel-rossetti.md,associated_institution,institutions/morris-marshall-faulkner.md,但丁·迦百利·罗塞蒂（Dante Gabriel Rossetti）,"莫里斯－马歇尔－福克纳公司（Morris, Marshall, Faulkner & Co.）",系统推断,body link: 莫里斯－马歇尔－福克纳公司
+persons/edward-burne-jones.md,involves_person,persons/william-morris.md,爱德华·伯恩-琼斯（Edward Burne-Jones）,威廉·莫里斯（William Morris）,系统推断,body link: 威廉·莫里斯
+persons/edward-burne-jones.md,related_to,cultures/pre-raphaelite-brotherhood.md,爱德华·伯恩-琼斯（Edward Burne-Jones）,拉斐尔前派兄弟会（Pre-Raphaelite Brotherhood）,系统推断,body link: 拉斐尔前派兄弟会
+persons/edward-burne-jones.md,relates_to_work,works/kelmscott-chaucer-1896.md,爱德华·伯恩-琼斯（Edward Burne-Jones）,"凯尔姆斯哥特《杰弗雷·乔叟作品集》（Kelmscott Chaucer, 1896）",系统推断,body link: 凯尔姆斯哥特《杰弗雷·乔叟作品集》
+persons/emery-walker.md,associated_institution,institutions/kelmscott-press.md,艾莫瑞·沃克（Emery Walker）,凯尔姆斯哥特印刷厂（Kelmscott Press）,系统推断,body link: 凯尔姆斯哥特印刷厂
+persons/emery-walker.md,associated_institution,institutions/doves-press.md,艾莫瑞·沃克（Emery Walker）,丹弗印刷厂（Doves Press）,系统推断,body link: 丹弗印刷厂
+persons/emery-walker.md,uses_procedure,procedures/private-printing.md,艾莫瑞·沃克（Emery Walker）,私人印刷（Private Printing）,系统推断,body link: 私人印刷
+persons/harry-peach.md,associated_institution,institutions/dryad-handicrafts.md,哈利·皮奇（Harry Peach）,德律阿得斯手工艺公司（Dryad Handicrafts）,系统推断,body link: 德律阿得斯手工艺公司
+persons/henry-cole.md,associated_institution,institutions/south-kensington-museum.md,亨利·科尔（Henry Cole）,南肯辛顿博物馆（South Kensington Museum）,系统推断,body link: 南肯辛顿博物馆
+persons/john-ruskin.md,involves_person,persons/augustus-pugin.md,约翰·拉斯金（John Ruskin）,A. W. N. 普金（A. W. N. Pugin）,系统推断,body link: A. W. N. 普金
+persons/may-morris.md,relates_to_term,terms/embroidery.md,梅·莫里斯（May Morris）,刺绣（Embroidery）,系统推断,body link: 刺绣
+persons/may-morris.md,involves_person,persons/william-morris.md,梅·莫里斯（May Morris）,威廉·莫里斯（William Morris）,系统推断,body link: 威廉·莫里斯
+persons/philip-webb.md,related_to,buildings/red-house.md,菲利普·韦伯（Philip Webb）,"红屋（Red House, 1859）",系统推断,body link: 红屋
+persons/philip-webb.md,associated_institution,institutions/morris-marshall-faulkner.md,菲利普·韦伯（Philip Webb）,"莫里斯－马歇尔－福克纳公司（Morris, Marshall, Faulkner & Co.）",系统推断,body link: 莫里斯－马歇尔－福克纳公司
+persons/philip-webb.md,uses_procedure,procedures/stained-glass-making.md,菲利普·韦伯（Philip Webb）,彩绘玻璃制作（Stained Glass Making）,系统推断,body link: 彩绘玻璃制作
+persons/william-de-morgan.md,relates_to_term,terms/tile.md,威廉·德·摩根（William de Morgan）,瓷砖（Tile）,系统推断,body link: 瓷砖
+persons/william-de-morgan.md,associated_institution,institutions/morris-marshall-faulkner.md,威廉·德·摩根（William de Morgan）,"莫里斯－马歇尔－福克纳公司（Morris, Marshall, Faulkner & Co.）",系统推断,body link: 莫里斯－马歇尔－福克纳公司
+persons/william-lethaby.md,associated_institution,institutions/central-school-of-arts-and-crafts.md,威廉·理查德·莱斯比（William Richard Lethaby）,中央工艺美术学校（Central School of Arts and Crafts）,系统推断,body link: 中央工艺美术学校
+persons/william-lethaby.md,related_to,concepts/design-education-reform.md,威廉·理查德·莱斯比（William Richard Lethaby）,设计教育革新（Design Education Reform）,系统推断,body link: 设计教育革新
+persons/william-morris.md,associated_institution,institutions/morris-and-co.md,威廉·莫里斯（William Morris）,莫里斯公司（Morris & Co.）,系统推断,body link: 莫里斯公司
+persons/william-morris.md,associated_institution,institutions/kelmscott-press.md,威廉·莫里斯（William Morris）,凯尔姆斯哥特印刷厂（Kelmscott Press）,系统推断,body link: 凯尔姆斯哥特印刷厂
+persons/william-morris.md,related_to,concepts/arts-and-crafts-movement.md,威廉·莫里斯（William Morris）,艺术与手工艺运动（Arts and Crafts Movement）,系统推断,body link: 艺术与手工艺运动
+institutions/art-workers-guild.md,associated_institution,institutions/arts-and-crafts-exhibition-society.md,艺术工作者协会（Art Workers' Guild）,艺术与手工艺展览协会（Arts and Crafts Exhibition Society）,系统推断,body link: 艺术与手工艺展览协会
+institutions/arts-and-crafts-exhibition-society.md,involves_person,persons/walter-crane.md,艺术与手工艺展览协会（Arts and Crafts Exhibition Society）,沃特·凯恩（Walter Crane）,系统推断,body link: 瓦尔特·克兰
+institutions/arts-and-crafts-exhibition-society.md,related_to,concepts/arts-and-crafts-movement.md,艺术与手工艺展览协会（Arts and Crafts Exhibition Society）,艺术与手工艺运动（Arts and Crafts Movement）,系统推断,body link: 艺术与手工艺运动
+institutions/arts-and-crafts-exhibition-society.md,associated_institution,institutions/art-workers-guild.md,艺术与手工艺展览协会（Arts and Crafts Exhibition Society）,艺术工作者协会（Art Workers' Guild）,系统推断,body link: 艺术工作者协会
+institutions/central-school-of-arts-and-crafts.md,involves_person,persons/william-lethaby.md,中央工艺美术学校（Central School of Arts and Crafts）,威廉·理查德·莱斯比（William Richard Lethaby）,系统推断,body link: 威廉·理查德·莱斯比
+institutions/central-school-of-arts-and-crafts.md,related_to,concepts/design-education-reform.md,中央工艺美术学校（Central School of Arts and Crafts）,设计教育革新（Design Education Reform）,系统推断,body link: 设计教育革新
+institutions/century-guild.md,involves_person,persons/arthur-mackmurdo.md,世纪行会（Century Guild）,阿瑟·赫吉特·马克穆多（Arthur Heygate Mackmurdo）,系统推断,body link: 阿瑟·赫吉特·马克穆多
+institutions/doves-press.md,involves_person,persons/cobden-sanderson.md,丹弗印刷厂（Doves Press）,科布登-桑德森（T. J. Cobden-Sanderson）,系统推断,body link: 科布登-桑德森
+institutions/doves-press.md,involves_person,persons/emery-walker.md,丹弗印刷厂（Doves Press）,艾莫瑞·沃克（Emery Walker）,系统推断,body link: 艾莫瑞·沃克
+institutions/dryad-handicrafts.md,involves_person,persons/harry-peach.md,德律阿得斯手工艺公司（Dryad Handicrafts）,哈利·皮奇（Harry Peach）,系统推断,body link: 哈利·皮奇
+institutions/essex-house-press.md,involves_person,persons/charles-robert-ashbee.md,艾塞克斯府印刷厂（Essex House Press）,查尔斯·罗伯特·阿什比（Charles Robert Ashbee）,系统推断,body link: 查尔斯·罗伯特·阿什比
+institutions/essex-house-press.md,relates_to_term,terms/albion-press.md,艾塞克斯府印刷厂（Essex House Press）,阿尔宾印刷机（Albion Press）,系统推断,body link: 阿尔宾印刷机
+institutions/guild-and-school-of-handicraft.md,involves_person,persons/charles-robert-ashbee.md,手工艺行会与学校（Guild and School of Handicraft）,查尔斯·罗伯特·阿什比（Charles Robert Ashbee）,系统推断,body link: 查尔斯·罗伯特·阿什比
+institutions/guild-and-school-of-handicraft.md,located_at,places/chipping-campden.md,手工艺行会与学校（Guild and School of Handicraft）,奇平坎普登（Chipping Campden）,系统推断,body link: 奇平坎普登
+institutions/guild-and-school-of-handicraft.md,related_to,concepts/art-and-life-integration.md,手工艺行会与学校（Guild and School of Handicraft）,艺术与生活融合（Art and Life Integration）,系统推断,body link: 艺术与生活融合
+institutions/home-arts-and-industries-association.md,related_to,concepts/craft-revival.md,家庭艺术与工业协会（Home Arts and Industries Association）,手工艺复兴（Craft Revival）,系统推断,body link: 手工艺复兴
+institutions/industrial-art-league.md,related_to,concepts/arts-and-crafts-movement.md,工业艺术联盟（Industrial Art League）,艺术与手工艺运动（Arts and Crafts Movement）,系统推断,body link: 工艺美术运动
+institutions/john-hardman.md,involves_person,persons/augustus-pugin.md,约翰·哈德曼公司（John Hardman Manufactory）,A. W. N. 普金（A. W. N. Pugin）,系统推断,body link: A. W. N. 普金
+institutions/kelmscott-press.md,involves_person,persons/william-morris.md,凯尔姆斯哥特印刷厂（Kelmscott Press）,威廉·莫里斯（William Morris）,系统推断,body link: 威廉·莫里斯
+institutions/kelmscott-press.md,relates_to_term,terms/golden-type.md,凯尔姆斯哥特印刷厂（Kelmscott Press）,金色字体（Golden Type）,系统推断,body link: 金色字体
+institutions/kelmscott-press.md,relates_to_work,works/kelmscott-chaucer-1896.md,凯尔姆斯哥特印刷厂（Kelmscott Press）,"凯尔姆斯哥特《杰弗雷·乔叟作品集》（Kelmscott Chaucer, 1896）",系统推断,body link: 《杰弗雷·乔叟作品集》
+institutions/morris-and-co.md,involves_person,persons/william-morris.md,莫里斯公司（Morris & Co.）,威廉·莫里斯（William Morris）,系统推断,body link: 威廉·莫里斯
+institutions/morris-and-co.md,associated_institution,institutions/morris-marshall-faulkner.md,莫里斯公司（Morris & Co.）,"莫里斯－马歇尔－福克纳公司（Morris, Marshall, Faulkner & Co.）",系统推断,body link: 莫里斯－马歇尔－福克纳公司
+institutions/morris-marshall-faulkner.md,involves_person,persons/william-morris.md,"莫里斯－马歇尔－福克纳公司（Morris, Marshall, Faulkner & Co.）",威廉·莫里斯（William Morris）,系统推断,body link: 威廉·莫里斯
+institutions/morris-marshall-faulkner.md,associated_institution,institutions/morris-and-co.md,"莫里斯－马歇尔－福克纳公司（Morris, Marshall, Faulkner & Co.）",莫里斯公司（Morris & Co.）,系统推断,body link: 莫里斯公司
+institutions/morris-marshall-faulkner.md,related_to,buildings/red-house.md,"莫里斯－马歇尔－福克纳公司（Morris, Marshall, Faulkner & Co.）","红屋（Red House, 1859）",系统推断,body link: 红屋
+institutions/royal-college-of-art.md,involves_person,persons/walter-crane.md,皇家艺术学院（Royal College of Art）,沃特·凯恩（Walter Crane）,系统推断,body link: 瓦尔特·克兰
+institutions/royal-college-of-art.md,involves_person,persons/william-lethaby.md,皇家艺术学院（Royal College of Art）,威廉·理查德·莱斯比（William Richard Lethaby）,系统推断,body link: 威廉·理查德·莱斯比
+institutions/royal-college-of-art.md,related_to,concepts/design-education-reform.md,皇家艺术学院（Royal College of Art）,设计教育革新（Design Education Reform）,系统推断,body link: 设计教育革新
+institutions/south-kensington-museum.md,located_at,places/south-kensington.md,南肯辛顿博物馆（South Kensington Museum）,南肯辛顿（South Kensington）,系统推断,body link: 南肯辛顿
+institutions/south-kensington-museum.md,involves_person,persons/henry-cole.md,南肯辛顿博物馆（South Kensington Museum）,亨利·科尔（Henry Cole）,系统推断,body link: 亨利·科尔
+cultures/pre-raphaelite-brotherhood.md,involves_person,persons/dante-gabriel-rossetti.md,拉斐尔前派兄弟会（Pre-Raphaelite Brotherhood）,但丁·迦百利·罗塞蒂（Dante Gabriel Rossetti）,系统推断,body link: 但丁·迦百利·罗塞蒂
+cultures/pre-raphaelite-brotherhood.md,involves_person,persons/edward-burne-jones.md,拉斐尔前派兄弟会（Pre-Raphaelite Brotherhood）,爱德华·伯恩-琼斯（Edward Burne-Jones）,系统推断,body link: 爱德华·伯恩-琼斯
+cultures/pre-raphaelite-brotherhood.md,related_to,concepts/medievalism.md,拉斐尔前派兄弟会（Pre-Raphaelite Brotherhood）,中世纪主义（Medievalism）,系统推断,body link: 中世纪主义
+places/chipping-campden.md,associated_institution,institutions/guild-and-school-of-handicraft.md,奇平坎普登（Chipping Campden）,手工艺行会与学校（Guild and School of Handicraft）,系统推断,body link: 手工艺行会与学校
+places/chipping-campden.md,located_at,places/cotswolds.md,奇平坎普登（Chipping Campden）,科茨沃尔德（Cotswolds）,系统推断,body link: 科茨沃尔德
+places/cotswolds.md,located_at,places/chipping-campden.md,科茨沃尔德（Cotswolds）,奇平坎普登（Chipping Campden）,系统推断,body link: 奇平坎普登
+places/merton-abbey.md,associated_institution,institutions/morris-and-co.md,莫顿修道院（Merton Abbey）,莫里斯公司（Morris & Co.）,系统推断,body link: 莫里斯公司
+places/merton-abbey.md,uses_procedure,procedures/hand-weaving.md,莫顿修道院（Merton Abbey）,手工编织（Hand Weaving）,系统推断,body link: 手工编织
+places/south-kensington.md,associated_institution,institutions/south-kensington-museum.md,南肯辛顿（South Kensington）,南肯辛顿博物馆（South Kensington Museum）,系统推断,body link: 南肯辛顿博物馆
+places/south-kensington.md,located_at,places/london.md,南肯辛顿（South Kensington）,伦敦（London）,系统推断,body link: 伦敦
+buildings/hill-house.md,involves_person,persons/charles-rennie-mackintosh.md,"希尔住宅（Hill House, 1904）",查尔斯·雷尼·麦金托什（Charles Rennie Mackintosh）,系统推断,body link: 查尔斯·雷尼·麦金托什
+buildings/perrycroft-house.md,involves_person,persons/cfa-voysey.md,佩里克罗夫特屋（Perrycroft House）,查尔斯·安尼斯雷·沃塞（C. F. A. Voysey）,系统推断,body link: 查尔斯·安尼斯雷·沃塞
+buildings/red-house.md,involves_person,persons/philip-webb.md,"红屋（Red House, 1859）",菲利普·韦伯（Philip Webb）,系统推断,body link: 菲利普·韦伯
+buildings/red-house.md,involves_person,persons/william-morris.md,"红屋（Red House, 1859）",威廉·莫里斯（William Morris）,系统推断,body link: 威廉·莫里斯
+buildings/red-house.md,associated_institution,institutions/morris-marshall-faulkner.md,"红屋（Red House, 1859）","莫里斯－马歇尔－福克纳公司（Morris, Marshall, Faulkner & Co.）",系统推断,body link: 莫里斯－马歇尔－福克纳公司
+works/ashbee-silver-bowl-1901.md,involves_person,persons/charles-robert-ashbee.md,"阿什比银碗与黄油刀（Ashbee Silver Bowl and Butter Knife, 1901）",查尔斯·罗伯特·阿什比（Charles Robert Ashbee）,系统推断,body link: 查尔斯·罗伯特·阿什比
+works/ashbee-silver-bowl-1901.md,associated_institution,institutions/guild-and-school-of-handicraft.md,"阿什比银碗与黄油刀（Ashbee Silver Bowl and Butter Knife, 1901）",手工艺行会与学校（Guild and School of Handicraft）,系统推断,body link: 手工艺行会与学校
+works/kelmscott-chaucer-1896.md,associated_institution,institutions/kelmscott-press.md,"凯尔姆斯哥特《杰弗雷·乔叟作品集》（Kelmscott Chaucer, 1896）",凯尔姆斯哥特印刷厂（Kelmscott Press）,系统推断,body link: 凯尔姆斯哥特印刷厂
+works/kelmscott-chaucer-1896.md,involves_person,persons/william-morris.md,"凯尔姆斯哥特《杰弗雷·乔叟作品集》（Kelmscott Chaucer, 1896）",威廉·莫里斯（William Morris）,系统推断,body link: 威廉·莫里斯
+works/kelmscott-chaucer-1896.md,involves_person,persons/edward-burne-jones.md,"凯尔姆斯哥特《杰弗雷·乔叟作品集》（Kelmscott Chaucer, 1896）",爱德华·伯恩-琼斯（Edward Burne-Jones）,系统推断,body link: 爱德华·伯恩-琼斯
+works/story-of-glittering-plain-1894.md,associated_institution,institutions/kelmscott-press.md,"《闪亮平原的故事》（The Story of the Glittering Plain, 1894）",凯尔姆斯哥特印刷厂（Kelmscott Press）,系统推断,body link: 凯尔姆斯哥特印刷厂
+works/story-of-glittering-plain-1894.md,uses_procedure,procedures/private-printing.md,"《闪亮平原的故事》（The Story of the Glittering Plain, 1894）",私人印刷（Private Printing）,系统推断,body link: 私人印刷
+works/sussex-chair-catalogue.md,relates_to_term,terms/sussex-chair.md,萨塞克斯椅目录页（Sussex Chair Catalogue Page）,萨塞克斯椅（Sussex Chair）,系统推断,body link: 萨塞克斯椅
+works/sussex-chair-catalogue.md,associated_institution,institutions/morris-and-co.md,萨塞克斯椅目录页（Sussex Chair Catalogue Page）,莫里斯公司（Morris & Co.）,系统推断,body link: 莫里斯公司
+publications/arts-and-crafts-journal.md,related_to,concepts/arts-and-crafts-movement.md,"《工艺美术》（Arts and Crafts, 1895–1898）",艺术与手工艺运动（Arts and Crafts Movement）,系统推断,body link: 艺术与手工艺运动
+publications/contrasts.md,involves_person,persons/augustus-pugin.md,"《对照》（Contrasts, 1836）",A. W. N. 普金（A. W. N. Pugin）,系统推断,body link: A. W. N. 普金
+publications/craftsmanship-in-competitive-industry.md,involves_person,persons/charles-robert-ashbee.md,"《竞争性行业中的工艺》（Craftsmanship in Competitive Industry, 1908）",查尔斯·罗伯特·阿什比（Charles Robert Ashbee）,系统推断,body link: 查尔斯·罗伯特·阿什比
+publications/craftsmanship-in-competitive-industry.md,associated_institution,institutions/essex-house-press.md,"《竞争性行业中的工艺》（Craftsmanship in Competitive Industry, 1908）",艾塞克斯府印刷厂（Essex House Press）,系统推断,body link: 艾塞克斯府印刷厂
+publications/das-englische-haus.md,related_to,concepts/arts-and-crafts-movement.md,"《英国之家》（Das Englische Haus, 1904）",艺术与手工艺运动（Arts and Crafts Movement）,系统推断,body link: 艺术与手工艺运动
+publications/news-from-nowhere.md,involves_person,persons/william-morris.md,"《乌有乡消息》（News from Nowhere, 1893）",威廉·莫里斯（William Morris）,系统推断,body link: 威廉·莫里斯
+publications/news-from-nowhere.md,related_to,concepts/socialism-and-utopia.md,"《乌有乡消息》（News from Nowhere, 1893）",社会主义与乌托邦（Socialism and Utopia）,系统推断,body link: 社会主义与乌托邦
+publications/seven-lamps-of-architecture.md,involves_person,persons/john-ruskin.md,"《建筑的七盏灯》（The Seven Lamps of Architecture, 1849）",约翰·拉斯金（John Ruskin）,系统推断,body link: 约翰·拉斯金
+publications/seven-lamps-of-architecture.md,related_to,concepts/honesty-of-materials.md,"《建筑的七盏灯》（The Seven Lamps of Architecture, 1849）",材料的诚实（Honesty of Materials）,系统推断,body link: 材料的诚实
+publications/seven-lamps-of-architecture.md,related_to,concepts/simplicity-of-design.md,"《建筑的七盏灯》（The Seven Lamps of Architecture, 1849）",设计的简洁性（Simplicity of Design）,系统推断,body link: 设计的简洁性
+publications/stones-of-venice.md,involves_person,persons/john-ruskin.md,"《威尼斯之石》（The Stones of Venice, 1853）",约翰·拉斯金（John Ruskin）,系统推断,body link: 约翰·拉斯金
+publications/stones-of-venice.md,related_to,concepts/critique-of-division-of-labor.md,"《威尼斯之石》（The Stones of Venice, 1853）",劳动分工批判（Critique of Division of Labour）,系统推断,body link: 劳动分工批判
+publications/the-craftsman.md,relates_to_term,terms/mission-style.md,"《工匠》（The Craftsman, 1903）",传教士风格（Mission Style）,系统推断,body link: 传教士风格
+publications/true-principles-pointed-christian-architecture.md,involves_person,persons/augustus-pugin.md,"《尖顶或基督教建筑的真正原理》（The True Principles of Pointed or Christian Architecture, 1841）",A. W. N. 普金（A. W. N. Pugin）,系统推断,body link: A. W. N. 普金
+publications/true-principles-pointed-christian-architecture.md,related_to,concepts/pugin-decoration-structure.md,"《尖顶或基督教建筑的真正原理》（The True Principles of Pointed or Christian Architecture, 1841）",普金的装饰与结构关系（Pugin: Decoration and Structure）,系统推断,body link: 普金的装饰与结构关系
+publications/unto-this-last.md,involves_person,persons/john-ruskin.md,"《给未来者言》（Unto This Last, 1862）",约翰·拉斯金（John Ruskin）,系统推断,body link: 约翰·拉斯金
+terms/albion-press.md,associated_institution,institutions/essex-house-press.md,阿尔宾印刷机（Albion Press）,艾塞克斯府印刷厂（Essex House Press）,系统推断,body link: 艾塞克斯府印刷厂
+terms/albion-press.md,associated_institution,institutions/kelmscott-press.md,阿尔宾印刷机（Albion Press）,凯尔姆斯哥特印刷厂（Kelmscott Press）,系统推断,body link: 凯尔姆斯哥特印刷厂
+terms/chaucer-type.md,involves_person,persons/william-morris.md,乔叟字体（Chaucer Type）,威廉·莫里斯（William Morris）,系统推断,body link: 威廉·莫里斯
+terms/chaucer-type.md,associated_institution,institutions/kelmscott-press.md,乔叟字体（Chaucer Type）,凯尔姆斯哥特印刷厂（Kelmscott Press）,系统推断,body link: 凯尔姆斯哥特印刷厂
+terms/chaucer-type.md,relates_to_work,works/kelmscott-chaucer-1896.md,乔叟字体（Chaucer Type）,"凯尔姆斯哥特《杰弗雷·乔叟作品集》（Kelmscott Chaucer, 1896）",系统推断,body link: 《杰弗雷·乔叟作品集》
+terms/embroidery.md,involves_person,persons/may-morris.md,刺绣（Embroidery）,梅·莫里斯（May Morris）,系统推断,body link: 梅·莫里斯
+terms/embroidery.md,associated_institution,institutions/morris-and-co.md,刺绣（Embroidery）,莫里斯公司（Morris & Co.）,系统推断,body link: 莫里斯公司
+terms/golden-type.md,involves_person,persons/william-morris.md,金色字体（Golden Type）,威廉·莫里斯（William Morris）,系统推断,body link: 威廉·莫里斯
+terms/golden-type.md,associated_institution,institutions/kelmscott-press.md,金色字体（Golden Type）,凯尔姆斯哥特印刷厂（Kelmscott Press）,系统推断,body link: 凯尔姆斯哥特印刷厂
+terms/lesser-arts.md,involves_person,persons/william-morris.md,次要艺术（The Lesser Arts）,威廉·莫里斯（William Morris）,系统推断,body link: 威廉·莫里斯
+terms/lesser-arts.md,related_to,concepts/arts-and-crafts-movement.md,次要艺术（The Lesser Arts）,艺术与手工艺运动（Arts and Crafts Movement）,系统推断,body link: 艺术与手工艺运动
+terms/mission-style.md,related_to,concepts/arts-and-crafts-movement.md,传教士风格（Mission Style）,艺术与手工艺运动（Arts and Crafts Movement）,系统推断,body link: 艺术与手工艺运动
+terms/mission-style.md,cited_by,publications/the-craftsman.md,传教士风格（Mission Style）,"《工匠》（The Craftsman, 1903）",系统推断,body link: 《工匠》
+terms/morris-chair.md,involves_person,persons/philip-webb.md,莫里斯椅（Morris Chair）,菲利普·韦伯（Philip Webb）,系统推断,body link: 菲利普·韦伯
+terms/morris-chair.md,associated_institution,institutions/morris-and-co.md,莫里斯椅（Morris Chair）,莫里斯公司（Morris & Co.）,系统推断,body link: 莫里斯公司
+terms/stained-glass.md,uses_procedure,procedures/stained-glass-making.md,彩绘玻璃（Stained Glass）,彩绘玻璃制作（Stained Glass Making）,系统推断,body link: 彩绘玻璃制作
+terms/stained-glass.md,associated_institution,institutions/morris-marshall-faulkner.md,彩绘玻璃（Stained Glass）,"莫里斯－马歇尔－福克纳公司（Morris, Marshall, Faulkner & Co.）",系统推断,body link: 莫里斯－马歇尔－福克纳公司
+terms/sussex-chair.md,involves_person,persons/william-morris.md,萨塞克斯椅（Sussex Chair）,威廉·莫里斯（William Morris）,系统推断,body link: 威廉·莫里斯
+terms/sussex-chair.md,associated_institution,institutions/morris-and-co.md,萨塞克斯椅（Sussex Chair）,莫里斯公司（Morris & Co.）,系统推断,body link: 莫里斯公司
+terms/tapestry.md,uses_procedure,procedures/hand-weaving.md,挂毯（Tapestry）,手工编织（Hand Weaving）,系统推断,body link: 手工编织
+terms/tapestry.md,involves_person,persons/william-morris.md,挂毯（Tapestry）,威廉·莫里斯（William Morris）,系统推断,body link: 威廉·莫里斯
+terms/tile.md,involves_person,persons/william-de-morgan.md,瓷砖（Tile）,威廉·德·摩根（William de Morgan）,系统推断,body link: 威廉·德·摩根
+terms/troy-type.md,involves_person,persons/william-morris.md,特洛伊字体（Troy Type）,威廉·莫里斯（William Morris）,系统推断,body link: 威廉·莫里斯
+terms/troy-type.md,associated_institution,institutions/kelmscott-press.md,特洛伊字体（Troy Type）,凯尔姆斯哥特印刷厂（Kelmscott Press）,系统推断,body link: 凯尔姆斯哥特印刷厂
+terms/wallpaper.md,uses_procedure,procedures/wallpaper-printing.md,壁纸（Wallpaper）,壁纸印刷（Wallpaper Printing）,系统推断,body link: 壁纸印刷
+terms/wallpaper.md,involves_person,persons/william-morris.md,壁纸（Wallpaper）,威廉·莫里斯（William Morris）,系统推断,body link: 威廉·莫里斯
+concepts/art-and-life-integration.md,involves_person,persons/charles-robert-ashbee.md,艺术与生活融合（Art and Life Integration）,查尔斯·罗伯特·阿什比（Charles Robert Ashbee）,系统推断,body link: 查尔斯·罗伯特·阿什比
+concepts/art-and-life-integration.md,associated_institution,institutions/guild-and-school-of-handicraft.md,艺术与生活融合（Art and Life Integration）,手工艺行会与学校（Guild and School of Handicraft）,系统推断,body link: 手工艺行会与学校
+concepts/arts-and-crafts-movement.md,involves_person,persons/william-morris.md,艺术与手工艺运动（Arts and Crafts Movement）,威廉·莫里斯（William Morris）,系统推断,body link: 威廉·莫里斯
+concepts/arts-and-crafts-movement.md,associated_institution,institutions/arts-and-crafts-exhibition-society.md,艺术与手工艺运动（Arts and Crafts Movement）,艺术与手工艺展览协会（Arts and Crafts Exhibition Society）,系统推断,body link: 艺术与手工艺展览协会
+concepts/arts-and-crafts-movement.md,relates_to_term,terms/lesser-arts.md,艺术与手工艺运动（Arts and Crafts Movement）,次要艺术（The Lesser Arts）,系统推断,body link: 次要艺术
+concepts/craft-revival.md,involves_person,persons/william-lethaby.md,手工艺复兴（Craft Revival）,威廉·理查德·莱斯比（William Richard Lethaby）,系统推断,body link: 威廉·理查德·莱斯比
+concepts/craft-revival.md,associated_institution,institutions/central-school-of-arts-and-crafts.md,手工艺复兴（Craft Revival）,中央工艺美术学校（Central School of Arts and Crafts）,系统推断,body link: 中央工艺美术学校
+concepts/craft-romanticism.md,related_to,concepts/arts-and-crafts-movement.md,工艺浪漫主义（Craft Romanticism）,艺术与手工艺运动（Arts and Crafts Movement）,系统推断,body link: 艺术与手工艺运动
+concepts/critique-of-division-of-labor.md,involves_person,persons/john-ruskin.md,劳动分工批判（Critique of Division of Labour）,约翰·拉斯金（John Ruskin）,系统推断,body link: 约翰·拉斯金
+concepts/democratic-art.md,cited_by,publications/the-craftsman.md,民主艺术（Democratic Art）,"《工匠》（The Craftsman, 1903）",系统推断,body link: 《手工艺者》
+concepts/design-education-reform.md,involves_person,persons/william-lethaby.md,设计教育革新（Design Education Reform）,威廉·理查德·莱斯比（William Richard Lethaby）,系统推断,body link: 威廉·理查德·莱斯比
+concepts/design-education-reform.md,involves_person,persons/walter-crane.md,设计教育革新（Design Education Reform）,沃特·凯恩（Walter Crane）,系统推断,body link: 瓦尔特·克兰
+concepts/design-education-reform.md,associated_institution,institutions/royal-college-of-art.md,设计教育革新（Design Education Reform）,皇家艺术学院（Royal College of Art）,系统推断,body link: 皇家艺术学院
+concepts/honesty-of-materials.md,involves_person,persons/john-ruskin.md,材料的诚实（Honesty of Materials）,约翰·拉斯金（John Ruskin）,系统推断,body link: 约翰·拉斯金
+concepts/honesty-of-materials.md,cited_by,publications/seven-lamps-of-architecture.md,材料的诚实（Honesty of Materials）,"《建筑的七盏灯》（The Seven Lamps of Architecture, 1849）",系统推断,body link: 《建筑的七盏灯》
+concepts/medievalism.md,involves_person,persons/william-morris.md,中世纪主义（Medievalism）,威廉·莫里斯（William Morris）,系统推断,body link: 威廉·莫里斯
+concepts/medievalism.md,related_to,cultures/pre-raphaelite-brotherhood.md,中世纪主义（Medievalism）,拉斐尔前派兄弟会（Pre-Raphaelite Brotherhood）,系统推断,body link: 拉斐尔前派
+concepts/pugin-decoration-structure.md,involves_person,persons/augustus-pugin.md,普金的装饰与结构关系（Pugin: Decoration and Structure）,A. W. N. 普金（A. W. N. Pugin）,系统推断,body link: A. W. N. 普金
+concepts/simplicity-of-design.md,involves_person,persons/john-ruskin.md,设计的简洁性（Simplicity of Design）,约翰·拉斯金（John Ruskin）,系统推断,body link: 约翰·拉斯金
+concepts/simplicity-of-design.md,related_to,concepts/honesty-of-materials.md,设计的简洁性（Simplicity of Design）,材料的诚实（Honesty of Materials）,系统推断,body link: 材料的诚实
+concepts/socialism-and-utopia.md,involves_person,persons/william-morris.md,社会主义与乌托邦（Socialism and Utopia）,威廉·莫里斯（William Morris）,系统推断,body link: 威廉·莫里斯
+concepts/socialism-and-utopia.md,cited_by,publications/news-from-nowhere.md,社会主义与乌托邦（Socialism and Utopia）,"《乌有乡消息》（News from Nowhere, 1893）",系统推断,body link: 《乌有乡消息》
+events/arts-and-crafts-exhibition-society-founded-1887.md,associated_institution,institutions/arts-and-crafts-exhibition-society.md,"1887年艺术与手工艺展览协会成立（Arts and Crafts Exhibition Society Founded, 1887）",艺术与手工艺展览协会（Arts and Crafts Exhibition Society）,系统推断,body link: 艺术与手工艺展览协会
+events/arts-and-crafts-exhibition-society-founded-1887.md,involves_person,persons/cobden-sanderson.md,"1887年艺术与手工艺展览协会成立（Arts and Crafts Exhibition Society Founded, 1887）",科布登-桑德森（T. J. Cobden-Sanderson）,系统推断,body link: 科布登-桑德森
+events/great-exhibition-1851.md,involves_person,persons/henry-cole.md,1851年万国工业博览会（Great Exhibition of 1851）,亨利·科尔（Henry Cole）,系统推断,body link: 亨利·科尔
+events/guild-and-school-of-handicraft-founded-1888.md,associated_institution,institutions/guild-and-school-of-handicraft.md,"1888年手工艺行会与学校成立（Guild and School of Handicraft Founded, 1888）",手工艺行会与学校（Guild and School of Handicraft）,系统推断,body link: 手工艺行会与学校
+events/guild-and-school-of-handicraft-founded-1888.md,involves_person,persons/charles-robert-ashbee.md,"1888年手工艺行会与学校成立（Guild and School of Handicraft Founded, 1888）",查尔斯·罗伯特·阿什比（Charles Robert Ashbee）,系统推断,body link: 查尔斯·罗伯特·阿什比
+events/morris-firm-founded-1861.md,associated_institution,institutions/morris-marshall-faulkner.md,"1861年莫里斯商行成立（Morris Firm Founded, 1861）","莫里斯－马歇尔－福克纳公司（Morris, Marshall, Faulkner & Co.）",系统推断,body link: 莫里斯－马歇尔－福克纳公司
+events/morris-firm-founded-1861.md,involves_person,persons/william-morris.md,"1861年莫里斯商行成立（Morris Firm Founded, 1861）",威廉·莫里斯（William Morris）,系统推断,body link: 威廉·莫里斯
+events/morris-firm-founded-1861.md,related_to,buildings/red-house.md,"1861年莫里斯商行成立（Morris Firm Founded, 1861）","红屋（Red House, 1859）",系统推断,body link: 红屋
+procedures/hand-weaving.md,relates_to_term,terms/tapestry.md,手工编织（Hand Weaving）,挂毯（Tapestry）,系统推断,body link: 挂毯
+procedures/hand-weaving.md,located_at,places/merton-abbey.md,手工编织（Hand Weaving）,莫顿修道院（Merton Abbey）,系统推断,body link: 莫顿修道院
+procedures/private-printing.md,associated_institution,institutions/kelmscott-press.md,私人印刷（Private Printing）,凯尔姆斯哥特印刷厂（Kelmscott Press）,系统推断,body link: 凯尔姆斯哥特印刷厂
+procedures/private-printing.md,involves_person,persons/william-morris.md,私人印刷（Private Printing）,威廉·莫里斯（William Morris）,系统推断,body link: 威廉·莫里斯
+procedures/stained-glass-making.md,relates_to_term,terms/stained-glass.md,彩绘玻璃制作（Stained Glass Making）,彩绘玻璃（Stained Glass）,系统推断,body link: 彩绘玻璃
+procedures/stained-glass-making.md,involves_person,persons/philip-webb.md,彩绘玻璃制作（Stained Glass Making）,菲利普·韦伯（Philip Webb）,系统推断,body link: 菲利普·韦伯
+procedures/textile-printing.md,involves_person,persons/william-morris.md,织物印染（Textile Printing）,威廉·莫里斯（William Morris）,系统推断,body link: 威廉·莫里斯
+procedures/wallpaper-printing.md,relates_to_term,terms/wallpaper.md,壁纸印刷（Wallpaper Printing）,壁纸（Wallpaper）,系统推断,body link: 壁纸
+persons/augustus-pugin.md,influenced,persons/john-ruskin.md,A. W. N. 普金（A. W. N. Pugin）,约翰·拉斯金（John Ruskin）,专题校订,拉斯金卡 S1 L53：普金《真正原理》原则得到拉斯金支持
+persons/augustus-pugin.md,influenced,persons/william-morris.md,A. W. N. 普金（A. W. N. Pugin）,威廉·莫里斯（William Morris）,专题校订,拉斯金卡 S1 L53：普金原则得到莫里斯等维多利亚设计评论家支持
+persons/john-ruskin.md,influenced,persons/william-morris.md,约翰·拉斯金（John Ruskin）,威廉·莫里斯（William Morris）,专题校订,莫里斯卡 S1 L41：莫里斯受卡莱尔和拉斯金影响
+concepts/honesty-of-materials.md,part_of,concepts/arts-and-crafts-movement.md,材料的诚实（Honesty of Materials）,艺术与手工艺运动（Arts and Crafts Movement）,专题校订,材料诚实卡 S1 L11：拉斯金准则后来成为艺术与手工艺实践标志
+concepts/simplicity-of-design.md,part_of,concepts/arts-and-crafts-movement.md,设计的简洁性（Simplicity of Design）,艺术与手工艺运动（Arts and Crafts Movement）,专题校订,设计简洁性卡 S1 L11：与手工艺道德、材料诚实并列为运动准则
+institutions/morris-and-co.md,successor_of,institutions/morris-marshall-faulkner.md,莫里斯公司（Morris & Co.）,"莫里斯－马歇尔－福克纳公司（Morris, Marshall, Faulkner & Co.）",专题校订,莫里斯公司卡 S1 L74：1875年莫里斯成为唯一所有人后更名
+institutions/kelmscott-press.md,influenced,institutions/essex-house-press.md,凯尔姆斯哥特印刷厂（Kelmscott Press）,艾塞克斯府印刷厂（Essex House Press）,专题校订,艾塞克斯府卡 S1 L303：阿什比购买莫里斯两台阿尔宾机并雇佣其团队
+institutions/kelmscott-press.md,uses_procedure,procedures/private-printing.md,凯尔姆斯哥特印刷厂（Kelmscott Press）,私人印刷（Private Printing）,专题校订,凯尔姆斯哥特卡 S1 L260：莫里斯决心成立私人印刷企业
+institutions/kelmscott-press.md,uses_procedure,procedures/woodblock-printing-process.md,凯尔姆斯哥特印刷厂（Kelmscott Press）,雕版印刷（Woodblock Printing Process）,专题校订,乔叟集卡 S1 L276：87套伯恩-琼斯木刻插图
+institutions/morris-and-co.md,uses_procedure,procedures/wallpaper-printing.md,莫里斯公司（Morris & Co.）,壁纸印刷（Wallpaper Printing）,专题校订,莫里斯人物卡：设计壁纸、织物、家具与书籍
+institutions/morris-and-co.md,uses_procedure,procedures/textile-printing.md,莫里斯公司（Morris & Co.）,织物印染（Textile Printing）,专题校订,莫里斯人物卡：设计壁纸、织物、家具与书籍
+institutions/morris-and-co.md,uses_procedure,procedures/hand-weaving.md,莫里斯公司（Morris & Co.）,手工编织（Hand Weaving）,专题校订,莫里斯人物卡：设计壁纸、织物、家具与书籍
+institutions/morris-and-co.md,uses_procedure,procedures/stained-glass-making.md,莫里斯公司（Morris & Co.）,彩绘玻璃制作（Stained Glass Making）,专题校订,莫里斯公司卡 S1 L74：公司维持单次性彩绘玻璃和室内业务
+works/kelmscott-chaucer-1896.md,published_by,institutions/kelmscott-press.md,"凯尔姆斯哥特《杰弗雷·乔叟作品集》（Kelmscott Chaucer, 1896）",凯尔姆斯哥特印刷厂（Kelmscott Press）,专题校订,乔叟集卡 S1 L276：莫里斯印刷厂印制
+works/story-of-glittering-plain-1894.md,published_by,institutions/kelmscott-press.md,"《闪亮平原的故事》（The Story of the Glittering Plain, 1894）",凯尔姆斯哥特印刷厂（Kelmscott Press）,专题校订,作品卡：凯尔姆斯哥特印刷厂出版物
+publications/news-from-nowhere.md,authored_by,persons/william-morris.md,"《乌有乡消息》（News from Nowhere, 1893）",威廉·莫里斯（William Morris）,专题校订,《乌有乡消息》卡 S1 L108：莫里斯1893年出版
+publications/stones-of-venice.md,authored_by,persons/john-ruskin.md,"《威尼斯之石》（The Stones of Venice, 1853）",约翰·拉斯金（John Ruskin）,专题校订,《威尼斯之石》卡：拉斯金1853年出版
+publications/seven-lamps-of-architecture.md,authored_by,persons/john-ruskin.md,"《建筑的七盏灯》（The Seven Lamps of Architecture, 1849）",约翰·拉斯金（John Ruskin）,专题校订,《建筑的七盏灯》卡：拉斯金1849年出版
+publications/unto-this-last.md,authored_by,persons/john-ruskin.md,"《给未来者言》（Unto This Last, 1862）",约翰·拉斯金（John Ruskin）,专题校订,《给未来者言》卡：拉斯金1862年出版
+publications/contrasts.md,authored_by,persons/augustus-pugin.md,"《对照》（Contrasts, 1836）",A. W. N. 普金（A. W. N. Pugin）,专题校订,《对照》卡：普金1836年出版
+publications/true-principles-pointed-christian-architecture.md,authored_by,persons/augustus-pugin.md,"《尖顶或基督教建筑的真正原理》（The True Principles of Pointed or Christian Architecture, 1841）",A. W. N. 普金（A. W. N. Pugin）,专题校订,《真正原理》卡：普金1841年出版
+works/hobby-horse-cover-1884.md,associated_institution,institutions/century-guild.md,"《木马》封面（Hobby Horse Cover, 1884）",世纪行会（Century Guild）,专题校订,《木马》封面卡 S1 L255：世纪行会杂志封面
+publications/the-studio.md,related_to,concepts/arts-and-crafts-movement.md,"《工作室》（The Studio, 1893）",艺术与手工艺运动（Arts and Crafts Movement）,专题校订,《工作室》卡 S1 L327：传播莫里斯、马克穆多、阿什比等人作品
+events/great-exhibition-1851.md,related_to,concepts/arts-and-crafts-movement.md,1851年万国工业博览会（Great Exhibition of 1851）,艺术与手工艺运动（Arts and Crafts Movement）,专题校订,艺术与手工艺运动卡 S1 L7：与科尔路线相对，把设计置于工业文化讨论核心
+publications/arts-and-crafts-journal.md,related_to,concepts/arts-and-crafts-movement.md,"《工艺美术》（Arts and Crafts, 1895–1898）",艺术与手工艺运动（Arts and Crafts Movement）,专题校订,《工艺美术》卡：以英国《工艺美术论集》为蓝本传播拉斯金与莫里斯理想
+publications/craftsmanship-in-competitive-industry.md,authored_by,persons/charles-robert-ashbee.md,"《竞争性行业中的工艺》（Craftsmanship in Competitive Industry, 1908）",查尔斯·罗伯特·阿什比（Charles Robert Ashbee）,专题校订,《竞争性行业中的工艺》卡 S1 L222：阿什比1908年著作
+publications/craftsmanship-in-competitive-industry.md,published_by,institutions/essex-house-press.md,"《竞争性行业中的工艺》（Craftsmanship in Competitive Industry, 1908）",艾塞克斯府印刷厂（Essex House Press）,专题校订,《竞争性行业中的工艺》卡 S1 L222：艾塞克斯府印刷厂出版
+institutions/century-guild.md,related_to,concepts/arts-and-crafts-movement.md,世纪行会（Century Guild）,艺术与手工艺运动（Arts and Crafts Movement）,专题校订,世纪行会卡：艺术与手工艺运动组织
+persons/cfa-voysey.md,related_to,concepts/arts-and-crafts-movement.md,查尔斯·安尼斯雷·沃塞（C. F. A. Voysey）,艺术与手工艺运动（Arts and Crafts Movement）,专题校订,沃伊齐卡：艺术与手工艺运动建筑师
+institutions/dryad-handicrafts.md,related_to,concepts/arts-and-crafts-movement.md,德律阿得斯手工艺公司（Dryad Handicrafts）,艺术与手工艺运动（Arts and Crafts Movement）,专题校订,德律阿得斯卡：受拉斯金与莫里斯影响的手工艺企业
+concepts/guild-system.md,related_to,concepts/arts-and-crafts-movement.md,行会制度（Guild System）,艺术与手工艺运动（Arts and Crafts Movement）,专题校订,行会制度卡：运动以中世纪行会理想批判工厂制度
+concepts/design-reform.md,related_to,concepts/arts-and-crafts-movement.md,设计改革（Design Reform）,艺术与手工艺运动（Arts and Crafts Movement）,专题校订,设计改革卡：运动处于19世纪设计改革谱系
+concepts/commerce-and-craftsmanship.md,related_to,concepts/arts-and-crafts-movement.md,商业与手工艺（Commerce and Craftsmanship）,艺术与手工艺运动（Arts and Crafts Movement）,专题校订,商业与手工艺卡：运动的核心张力之一
+institutions/liberty-and-co.md,related_to,concepts/arts-and-crafts-movement.md,利伯提公司（Liberty & Co.）,艺术与手工艺运动（Arts and Crafts Movement）,专题校订,利伯提卡：以商业化方式传播手工艺风格
+persons/christopher-dresser.md,related_to,concepts/arts-and-crafts-movement.md,克里斯托弗·德雷瑟（Christopher Dresser）,艺术与手工艺运动（Arts and Crafts Movement）,专题校订,德雷瑟卡 S1 L117：反对普金与拉斯金原教旨主义，构成对照
+political-entities/british-empire.md,related_to,events/great-exhibition-1851.md,大英帝国（British Empire）,1851年万国工业博览会（Great Exhibition of 1851）,专题校订,1851年博览会卡：帝国范围与殖民展示构成运动背景

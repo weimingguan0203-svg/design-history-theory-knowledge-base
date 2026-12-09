@@ -1,0 +1,61 @@
+---
+title: "斯柯达机枪（Škoda Machine Gun, 1893）"
+name_en: "Škoda Machine Gun"
+type: work
+sub_type: weapon
+translation_note: "Škoda Machine Gun 为项目对图注器物的英译。"
+tags: ["作品", "武器", "捷克"]
+sources:
+  - citation: "马格林《世界设计史》第11章 博览会时代：英国之外的欧洲，L195、L198"
+    location: "第11章 博览会时代：英国之外的欧洲，L195、L198"
+    doc_id: margolin-world-design-history-ch11
+    evidence_ref:
+      doc_id: margolin-world-design-history-ch11
+      source_file: 02-sources/margolin-world-design-history-ch11/full.md
+      chapter_id: ch11-exposition-era-europe-beyond-britain
+      chunk_id: null
+created: 2026-12-09
+updated: 2026-12-09
+confidence: medium
+consensus: tentative
+source_count: 1
+last_verified: 2026-12-09
+review_due: 2027-12-09
+version: 1
+evidence_status: source_backed
+verification_level: L1
+verification_methods: [source_reading]
+relations: []
+---
+
+## 描述
+
+**中文：** 斯柯达机枪是1893年斯柯达厂为奥地利陆军生产的新型机枪（图11.10）。
+
+**English:** The Škoda machine gun of 1893 was the new weapon Škoda Works produced for the Austrian army (fig. 11.10).
+
+## 核心内容
+
+- **器物**：图11.10为1893年斯柯达机枪，是斯柯达厂给奥地利陆军生产的新型机枪。[S1，L195]
+
+## 在层级体系中的位置
+
+本卡尚未挂接 domain / dimension / theme / topic。当前项目领域配置仍为源项目（信息可视化史），需先完成《世界设计史》领域适配，再按主题发现流程回填；这是研究债务，不用占位值伪装完成。
+
+## 相关知识元
+
+- [斯柯达厂](../institutions/skoda-works.md)
+- [武器制造](../procedures/firearm-making.md)
+
+## 验证状态
+
+- **证据状态**: source_backed
+- **验证层级**: L1
+- **验证平台**: 原书文本
+- **匹配质量**: 直接陈述
+- **验证日期**: 2026-12-09
+- **证据范围**: source_claim
+
+## 参考文献
+
+1. 马格林《世界设计史》第11章 博览会时代：英国之外的欧洲，L195、L198。

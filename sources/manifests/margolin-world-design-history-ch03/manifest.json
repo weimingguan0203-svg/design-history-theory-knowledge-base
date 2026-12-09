@@ -1,0 +1,15 @@
+{
+  "doc_id": "margolin-world-design-history-ch03",
+  "kind": "text",
+  "language": "zh",
+  "profile": "registered-only",
+  "source_assets": [
+    {
+      "path": "full.md",
+      "sha256": "31c6f70615f3647d86adb5d496fd602bb8424e62910674f7722497a4362811e2",
+      "bytes": 34250
+    }
+  ],
+  "status": "registered_not_ingested",
+  "note": "本目录只登记第3章文本用于建卡，未完成 compact-v4 覆盖证明与语义验收。"
+}

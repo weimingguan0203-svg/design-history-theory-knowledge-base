@@ -1,0 +1,62 @@
+---
+title: "飞艇（Airship）"
+name_en: "Airship"
+type: term
+sub_type: other
+translation_note: "Airship 为项目对“飞艇”的英译。"
+tags: ["术语", "航空技术", "一战"]
+sources:
+  - citation: "马格林《世界设计史》第19章 第一次世界大战，L53"
+    location: "第19章 第一次世界大战，L53"
+    doc_id: margolin-world-design-history-ch19
+    evidence_ref:
+      doc_id: margolin-world-design-history-ch19
+      source_file: 02-sources/margolin-world-design-history-ch19/full.md
+      chapter_id: ch19-modern-design-europe-america
+      chunk_id: null
+created: 2026-12-09
+updated: 2026-12-09
+confidence: medium
+consensus: tentative
+source_count: 1
+last_verified: 2026-12-09
+review_due: 2027-12-09
+version: 1
+evidence_status: source_backed
+verification_level: L1
+verification_methods: [source_reading]
+relations: []
+---
+
+## 描述
+
+**中文：** 飞艇是有顶的巨大桁架、由内燃机提供动力的轻于空气飞行器，德国用于轰炸。
+
+**English:** The airship was a large powered truss with a roof, used by Germany as a bomber.
+
+## 核心内容
+
+- **结构**：飞艇是有顶的巨大桁架，由内燃机提供动力。[S1，L53]
+- **使用**：德国最高指挥部成功将飞艇作为轰炸机，因为能携带更大炸弹并飞得更高。[S1，L53]
+
+## 在层级体系中的位置
+
+本卡尚未挂接 domain / dimension / theme / topic。当前项目领域配置仍为源项目（信息可视化史），需先完成《世界设计史》领域适配，再按主题发现流程回填；这是研究债务，不用占位值伪装完成。
+
+## 相关知识元
+
+- [齐柏林飞艇](../works/zeppelin-airship.md)
+- [R80飞艇](../works/r80-airship.md)
+
+## 验证状态
+
+- **证据状态**: source_backed
+- **验证层级**: L1
+- **验证平台**: 原书文本
+- **匹配质量**: 直接陈述
+- **验证日期**: 2026-12-09
+- **证据范围**: source_claim
+
+## 参考文献
+
+1. 马格林《世界设计史》第19章 第一次世界大战，L53。

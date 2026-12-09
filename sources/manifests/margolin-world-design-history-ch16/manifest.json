@@ -1,0 +1,15 @@
+{
+  "doc_id": "margolin-world-design-history-ch16",
+  "kind": "text",
+  "language": "zh",
+  "profile": "registered-only",
+  "source_assets": [
+    {
+      "path": "full.md",
+      "sha256": "6c07e034b33c37e2f2ababe524a44b91bd55242c939354d4db647192ce1d6c5d",
+      "bytes": 67082
+    }
+  ],
+  "status": "registered_not_ingested",
+  "note": "本目录只登记第16章文本用于蒸馏准备；原文引用的 images/*.jpg 未随工作文件提供，未作图片视觉核验，也未完成 compact-v4 覆盖证明与语义验收。"
+}
